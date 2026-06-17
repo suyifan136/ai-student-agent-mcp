@@ -147,25 +147,3 @@ curl.exe -s -X POST "http://127.0.0.1:8000/function_call" -H "Content-Type: appl
 pytest
 ```
 
-## 需要保留的文件
-
-- `app/`：核心应用代码
-- `requirements.txt`：依赖列表
-- `README.md`：项目说明
-- `tests/`：自动化测试
-- `scripts/`：调试与示例脚本
-- `samples/`：示例 PDF
-- `.gitignore`：忽略本地临时文件
-- `.env.example`：环境变量模板
-
-## 不应提交到 GitHub
-
-- `venv/`
-- `.env`
-- `uploads/`
-- `.pytest_cache/`
-- `example_pdf_result.json`
-
----
-
-如果你还想，我可以继续帮你把 `README.md` 再精简成一个更适合 GitHub 首页的版本。

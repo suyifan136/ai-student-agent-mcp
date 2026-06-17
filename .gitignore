@@ -1,0 +1,28 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Test and cache
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# Runtime uploads and temp output
+uploads/
+example_pdf_result.json
+
+# VS Code
+.vscode/
+
+# Misc
+.DS_Store
+*.log
